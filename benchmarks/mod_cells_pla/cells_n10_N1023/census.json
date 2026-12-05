@@ -1,0 +1,1386 @@
+{
+  "label": "mod1023",
+  "blocks": 54626,
+  "verified": 54626,
+  "failed": 0,
+  "skipped": 0,
+  "cells": [
+    {
+      "name": "mod1023_cell0000",
+      "file": "mod1023_cell0000.pla",
+      "inputs": 5,
+      "cubes": 2,
+      "occurrences": 9540,
+      "baseline_t": 0,
+      "baseline_qc": 2
+    },
+    {
+      "name": "mod1023_cell0001",
+      "file": "mod1023_cell0001.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 8800,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0002",
+      "file": "mod1023_cell0002.pla",
+      "inputs": 3,
+      "cubes": 2,
+      "occurrences": 6875,
+      "baseline_t": 0,
+      "baseline_qc": 2
+    },
+    {
+      "name": "mod1023_cell0003",
+      "file": "mod1023_cell0003.pla",
+      "inputs": 3,
+      "cubes": 2,
+      "occurrences": 6135,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0004",
+      "file": "mod1023_cell0004.pla",
+      "inputs": 3,
+      "cubes": 3,
+      "occurrences": 6085,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0005",
+      "file": "mod1023_cell0005.pla",
+      "inputs": 3,
+      "cubes": 2,
+      "occurrences": 4840,
+      "baseline_t": 0,
+      "baseline_qc": 2
+    },
+    {
+      "name": "mod1023_cell0006",
+      "file": "mod1023_cell0006.pla",
+      "inputs": 4,
+      "cubes": 2,
+      "occurrences": 4235,
+      "baseline_t": 0,
+      "baseline_qc": 2
+    },
+    {
+      "name": "mod1023_cell0007",
+      "file": "mod1023_cell0007.pla",
+      "inputs": 3,
+      "cubes": 2,
+      "occurrences": 4180,
+      "baseline_t": 0,
+      "baseline_qc": 2
+    },
+    {
+      "name": "mod1023_cell0008",
+      "file": "mod1023_cell0008.pla",
+      "inputs": 3,
+      "cubes": 3,
+      "occurrences": 3575,
+      "baseline_t": 12,
+      "baseline_qc": 15
+    },
+    {
+      "name": "mod1023_cell0009",
+      "file": "mod1023_cell0009.pla",
+      "inputs": 5,
+      "cubes": 2,
+      "occurrences": 3170,
+      "baseline_t": 0,
+      "baseline_qc": 2
+    },
+    {
+      "name": "mod1023_cell0010",
+      "file": "mod1023_cell0010.pla",
+      "inputs": 3,
+      "cubes": 3,
+      "occurrences": 3120,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0011",
+      "file": "mod1023_cell0011.pla",
+      "inputs": 3,
+      "cubes": 4,
+      "occurrences": 3065,
+      "baseline_t": 4,
+      "baseline_qc": 8
+    },
+    {
+      "name": "mod1023_cell0012",
+      "file": "mod1023_cell0012.pla",
+      "inputs": 5,
+      "cubes": 2,
+      "occurrences": 3010,
+      "baseline_t": 0,
+      "baseline_qc": 2
+    },
+    {
+      "name": "mod1023_cell0013",
+      "file": "mod1023_cell0013.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 2970,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0014",
+      "file": "mod1023_cell0014.pla",
+      "inputs": 3,
+      "cubes": 5,
+      "occurrences": 2700,
+      "baseline_t": 12,
+      "baseline_qc": 17
+    },
+    {
+      "name": "mod1023_cell0015",
+      "file": "mod1023_cell0015.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 2680,
+      "baseline_t": 8,
+      "baseline_qc": 11
+    },
+    {
+      "name": "mod1023_cell0016",
+      "file": "mod1023_cell0016.pla",
+      "inputs": 4,
+      "cubes": 3,
+      "occurrences": 2680,
+      "baseline_t": 8,
+      "baseline_qc": 11
+    },
+    {
+      "name": "mod1023_cell0017",
+      "file": "mod1023_cell0017.pla",
+      "inputs": 4,
+      "cubes": 4,
+      "occurrences": 2680,
+      "baseline_t": 8,
+      "baseline_qc": 12
+    },
+    {
+      "name": "mod1023_cell0018",
+      "file": "mod1023_cell0018.pla",
+      "inputs": 4,
+      "cubes": 2,
+      "occurrences": 2655,
+      "baseline_t": 0,
+      "baseline_qc": 2
+    },
+    {
+      "name": "mod1023_cell0019",
+      "file": "mod1023_cell0019.pla",
+      "inputs": 7,
+      "cubes": 2,
+      "occurrences": 2640,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0020",
+      "file": "mod1023_cell0020.pla",
+      "inputs": 7,
+      "cubes": 2,
+      "occurrences": 2640,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0021",
+      "file": "mod1023_cell0021.pla",
+      "inputs": 7,
+      "cubes": 2,
+      "occurrences": 2640,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0022",
+      "file": "mod1023_cell0022.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 2315,
+      "baseline_t": 0,
+      "baseline_qc": 3
+    },
+    {
+      "name": "mod1023_cell0023",
+      "file": "mod1023_cell0023.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 2200,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0024",
+      "file": "mod1023_cell0024.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 2160,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0025",
+      "file": "mod1023_cell0025.pla",
+      "inputs": 5,
+      "cubes": 2,
+      "occurrences": 2160,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0026",
+      "file": "mod1023_cell0026.pla",
+      "inputs": 4,
+      "cubes": 3,
+      "occurrences": 2160,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0027",
+      "file": "mod1023_cell0027.pla",
+      "inputs": 4,
+      "cubes": 2,
+      "occurrences": 2160,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0028",
+      "file": "mod1023_cell0028.pla",
+      "inputs": 5,
+      "cubes": 2,
+      "occurrences": 1520,
+      "baseline_t": 0,
+      "baseline_qc": 2
+    },
+    {
+      "name": "mod1023_cell0029",
+      "file": "mod1023_cell0029.pla",
+      "inputs": 3,
+      "cubes": 2,
+      "occurrences": 1340,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0030",
+      "file": "mod1023_cell0030.pla",
+      "inputs": 3,
+      "cubes": 5,
+      "occurrences": 1265,
+      "baseline_t": 12,
+      "baseline_qc": 17
+    },
+    {
+      "name": "mod1023_cell0031",
+      "file": "mod1023_cell0031.pla",
+      "inputs": 4,
+      "cubes": 2,
+      "occurrences": 1205,
+      "baseline_t": 0,
+      "baseline_qc": 2
+    },
+    {
+      "name": "mod1023_cell0032",
+      "file": "mod1023_cell0032.pla",
+      "inputs": 5,
+      "cubes": 2,
+      "occurrences": 1175,
+      "baseline_t": 0,
+      "baseline_qc": 2
+    },
+    {
+      "name": "mod1023_cell0033",
+      "file": "mod1023_cell0033.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 1100,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0034",
+      "file": "mod1023_cell0034.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 1100,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0035",
+      "file": "mod1023_cell0035.pla",
+      "inputs": 3,
+      "cubes": 3,
+      "occurrences": 1050,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0036",
+      "file": "mod1023_cell0036.pla",
+      "inputs": 3,
+      "cubes": 2,
+      "occurrences": 1050,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0037",
+      "file": "mod1023_cell0037.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 1035,
+      "baseline_t": 0,
+      "baseline_qc": 3
+    },
+    {
+      "name": "mod1023_cell0038",
+      "file": "mod1023_cell0038.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 1035,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0039",
+      "file": "mod1023_cell0039.pla",
+      "inputs": 5,
+      "cubes": 2,
+      "occurrences": 1035,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0040",
+      "file": "mod1023_cell0040.pla",
+      "inputs": 3,
+      "cubes": 3,
+      "occurrences": 1005,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0041",
+      "file": "mod1023_cell0041.pla",
+      "inputs": 3,
+      "cubes": 3,
+      "occurrences": 1005,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0042",
+      "file": "mod1023_cell0042.pla",
+      "inputs": 5,
+      "cubes": 2,
+      "occurrences": 896,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0043",
+      "file": "mod1023_cell0043.pla",
+      "inputs": 5,
+      "cubes": 2,
+      "occurrences": 837,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0044",
+      "file": "mod1023_cell0044.pla",
+      "inputs": 5,
+      "cubes": 2,
+      "occurrences": 836,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0045",
+      "file": "mod1023_cell0045.pla",
+      "inputs": 4,
+      "cubes": 2,
+      "occurrences": 825,
+      "baseline_t": 0,
+      "baseline_qc": 2
+    },
+    {
+      "name": "mod1023_cell0046",
+      "file": "mod1023_cell0046.pla",
+      "inputs": 4,
+      "cubes": 3,
+      "occurrences": 670,
+      "baseline_t": 8,
+      "baseline_qc": 11
+    },
+    {
+      "name": "mod1023_cell0047",
+      "file": "mod1023_cell0047.pla",
+      "inputs": 4,
+      "cubes": 4,
+      "occurrences": 670,
+      "baseline_t": 8,
+      "baseline_qc": 12
+    },
+    {
+      "name": "mod1023_cell0048",
+      "file": "mod1023_cell0048.pla",
+      "inputs": 3,
+      "cubes": 4,
+      "occurrences": 670,
+      "baseline_t": 4,
+      "baseline_qc": 8
+    },
+    {
+      "name": "mod1023_cell0049",
+      "file": "mod1023_cell0049.pla",
+      "inputs": 5,
+      "cubes": 2,
+      "occurrences": 615,
+      "baseline_t": 0,
+      "baseline_qc": 2
+    },
+    {
+      "name": "mod1023_cell0050",
+      "file": "mod1023_cell0050.pla",
+      "inputs": 4,
+      "cubes": 1,
+      "occurrences": 550,
+      "baseline_t": 0,
+      "baseline_qc": 1
+    },
+    {
+      "name": "mod1023_cell0051",
+      "file": "mod1023_cell0051.pla",
+      "inputs": 4,
+      "cubes": 3,
+      "occurrences": 550,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0052",
+      "file": "mod1023_cell0052.pla",
+      "inputs": 4,
+      "cubes": 2,
+      "occurrences": 550,
+      "baseline_t": 0,
+      "baseline_qc": 2
+    },
+    {
+      "name": "mod1023_cell0053",
+      "file": "mod1023_cell0053.pla",
+      "inputs": 3,
+      "cubes": 3,
+      "occurrences": 550,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0054",
+      "file": "mod1023_cell0054.pla",
+      "inputs": 4,
+      "cubes": 2,
+      "occurrences": 540,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0055",
+      "file": "mod1023_cell0055.pla",
+      "inputs": 4,
+      "cubes": 3,
+      "occurrences": 540,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0056",
+      "file": "mod1023_cell0056.pla",
+      "inputs": 3,
+      "cubes": 4,
+      "occurrences": 500,
+      "baseline_t": 4,
+      "baseline_qc": 8
+    },
+    {
+      "name": "mod1023_cell0057",
+      "file": "mod1023_cell0057.pla",
+      "inputs": 6,
+      "cubes": 2,
+      "occurrences": 495,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0058",
+      "file": "mod1023_cell0058.pla",
+      "inputs": 4,
+      "cubes": 3,
+      "occurrences": 495,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0059",
+      "file": "mod1023_cell0059.pla",
+      "inputs": 4,
+      "cubes": 2,
+      "occurrences": 495,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0060",
+      "file": "mod1023_cell0060.pla",
+      "inputs": 4,
+      "cubes": 4,
+      "occurrences": 495,
+      "baseline_t": 8,
+      "baseline_qc": 12
+    },
+    {
+      "name": "mod1023_cell0061",
+      "file": "mod1023_cell0061.pla",
+      "inputs": 4,
+      "cubes": 3,
+      "occurrences": 495,
+      "baseline_t": 8,
+      "baseline_qc": 11
+    },
+    {
+      "name": "mod1023_cell0062",
+      "file": "mod1023_cell0062.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 450,
+      "baseline_t": 8,
+      "baseline_qc": 11
+    },
+    {
+      "name": "mod1023_cell0063",
+      "file": "mod1023_cell0063.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 450,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0064",
+      "file": "mod1023_cell0064.pla",
+      "inputs": 4,
+      "cubes": 2,
+      "occurrences": 440,
+      "baseline_t": 0,
+      "baseline_qc": 2
+    },
+    {
+      "name": "mod1023_cell0065",
+      "file": "mod1023_cell0065.pla",
+      "inputs": 5,
+      "cubes": 2,
+      "occurrences": 415,
+      "baseline_t": 0,
+      "baseline_qc": 2
+    },
+    {
+      "name": "mod1023_cell0066",
+      "file": "mod1023_cell0066.pla",
+      "inputs": 6,
+      "cubes": 2,
+      "occurrences": 415,
+      "baseline_t": 0,
+      "baseline_qc": 2
+    },
+    {
+      "name": "mod1023_cell0067",
+      "file": "mod1023_cell0067.pla",
+      "inputs": 5,
+      "cubes": 2,
+      "occurrences": 354,
+      "baseline_t": 0,
+      "baseline_qc": 2
+    },
+    {
+      "name": "mod1023_cell0068",
+      "file": "mod1023_cell0068.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 335,
+      "baseline_t": 8,
+      "baseline_qc": 11
+    },
+    {
+      "name": "mod1023_cell0069",
+      "file": "mod1023_cell0069.pla",
+      "inputs": 5,
+      "cubes": 2,
+      "occurrences": 335,
+      "baseline_t": 0,
+      "baseline_qc": 2
+    },
+    {
+      "name": "mod1023_cell0070",
+      "file": "mod1023_cell0070.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 335,
+      "baseline_t": 8,
+      "baseline_qc": 11
+    },
+    {
+      "name": "mod1023_cell0071",
+      "file": "mod1023_cell0071.pla",
+      "inputs": 4,
+      "cubes": 3,
+      "occurrences": 335,
+      "baseline_t": 8,
+      "baseline_qc": 11
+    },
+    {
+      "name": "mod1023_cell0072",
+      "file": "mod1023_cell0072.pla",
+      "inputs": 4,
+      "cubes": 4,
+      "occurrences": 335,
+      "baseline_t": 8,
+      "baseline_qc": 12
+    },
+    {
+      "name": "mod1023_cell0073",
+      "file": "mod1023_cell0073.pla",
+      "inputs": 4,
+      "cubes": 3,
+      "occurrences": 335,
+      "baseline_t": 8,
+      "baseline_qc": 11
+    },
+    {
+      "name": "mod1023_cell0074",
+      "file": "mod1023_cell0074.pla",
+      "inputs": 4,
+      "cubes": 4,
+      "occurrences": 335,
+      "baseline_t": 8,
+      "baseline_qc": 12
+    },
+    {
+      "name": "mod1023_cell0075",
+      "file": "mod1023_cell0075.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 330,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0076",
+      "file": "mod1023_cell0076.pla",
+      "inputs": 6,
+      "cubes": 2,
+      "occurrences": 330,
+      "baseline_t": 0,
+      "baseline_qc": 2
+    },
+    {
+      "name": "mod1023_cell0077",
+      "file": "mod1023_cell0077.pla",
+      "inputs": 5,
+      "cubes": 2,
+      "occurrences": 300,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0078",
+      "file": "mod1023_cell0078.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 275,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0079",
+      "file": "mod1023_cell0079.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 275,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0080",
+      "file": "mod1023_cell0080.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 275,
+      "baseline_t": 0,
+      "baseline_qc": 3
+    },
+    {
+      "name": "mod1023_cell0081",
+      "file": "mod1023_cell0081.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 275,
+      "baseline_t": 0,
+      "baseline_qc": 3
+    },
+    {
+      "name": "mod1023_cell0082",
+      "file": "mod1023_cell0082.pla",
+      "inputs": 3,
+      "cubes": 1,
+      "occurrences": 275,
+      "baseline_t": 0,
+      "baseline_qc": 1
+    },
+    {
+      "name": "mod1023_cell0083",
+      "file": "mod1023_cell0083.pla",
+      "inputs": 7,
+      "cubes": 2,
+      "occurrences": 275,
+      "baseline_t": 0,
+      "baseline_qc": 2
+    },
+    {
+      "name": "mod1023_cell0084",
+      "file": "mod1023_cell0084.pla",
+      "inputs": 7,
+      "cubes": 2,
+      "occurrences": 275,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0085",
+      "file": "mod1023_cell0085.pla",
+      "inputs": 7,
+      "cubes": 2,
+      "occurrences": 275,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0086",
+      "file": "mod1023_cell0086.pla",
+      "inputs": 3,
+      "cubes": 5,
+      "occurrences": 270,
+      "baseline_t": 12,
+      "baseline_qc": 17
+    },
+    {
+      "name": "mod1023_cell0087",
+      "file": "mod1023_cell0087.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 270,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0088",
+      "file": "mod1023_cell0088.pla",
+      "inputs": 5,
+      "cubes": 2,
+      "occurrences": 270,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0089",
+      "file": "mod1023_cell0089.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 270,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0090",
+      "file": "mod1023_cell0090.pla",
+      "inputs": 4,
+      "cubes": 3,
+      "occurrences": 270,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0091",
+      "file": "mod1023_cell0091.pla",
+      "inputs": 4,
+      "cubes": 2,
+      "occurrences": 270,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0092",
+      "file": "mod1023_cell0092.pla",
+      "inputs": 4,
+      "cubes": 2,
+      "occurrences": 270,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0093",
+      "file": "mod1023_cell0093.pla",
+      "inputs": 4,
+      "cubes": 2,
+      "occurrences": 270,
+      "baseline_t": 0,
+      "baseline_qc": 2
+    },
+    {
+      "name": "mod1023_cell0094",
+      "file": "mod1023_cell0094.pla",
+      "inputs": 4,
+      "cubes": 3,
+      "occurrences": 270,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0095",
+      "file": "mod1023_cell0095.pla",
+      "inputs": 6,
+      "cubes": 2,
+      "occurrences": 253,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0096",
+      "file": "mod1023_cell0096.pla",
+      "inputs": 6,
+      "cubes": 2,
+      "occurrences": 252,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0097",
+      "file": "mod1023_cell0097.pla",
+      "inputs": 5,
+      "cubes": 2,
+      "occurrences": 215,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0098",
+      "file": "mod1023_cell0098.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 180,
+      "baseline_t": 8,
+      "baseline_qc": 11
+    },
+    {
+      "name": "mod1023_cell0099",
+      "file": "mod1023_cell0099.pla",
+      "inputs": 4,
+      "cubes": 2,
+      "occurrences": 170,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0100",
+      "file": "mod1023_cell0100.pla",
+      "inputs": 4,
+      "cubes": 3,
+      "occurrences": 170,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0101",
+      "file": "mod1023_cell0101.pla",
+      "inputs": 6,
+      "cubes": 2,
+      "occurrences": 166,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0102",
+      "file": "mod1023_cell0102.pla",
+      "inputs": 6,
+      "cubes": 2,
+      "occurrences": 165,
+      "baseline_t": 0,
+      "baseline_qc": 2
+    },
+    {
+      "name": "mod1023_cell0103",
+      "file": "mod1023_cell0103.pla",
+      "inputs": 6,
+      "cubes": 2,
+      "occurrences": 165,
+      "baseline_t": 0,
+      "baseline_qc": 2
+    },
+    {
+      "name": "mod1023_cell0104",
+      "file": "mod1023_cell0104.pla",
+      "inputs": 6,
+      "cubes": 2,
+      "occurrences": 165,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0105",
+      "file": "mod1023_cell0105.pla",
+      "inputs": 4,
+      "cubes": 3,
+      "occurrences": 165,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0106",
+      "file": "mod1023_cell0106.pla",
+      "inputs": 4,
+      "cubes": 1,
+      "occurrences": 165,
+      "baseline_t": 0,
+      "baseline_qc": 1
+    },
+    {
+      "name": "mod1023_cell0107",
+      "file": "mod1023_cell0107.pla",
+      "inputs": 6,
+      "cubes": 2,
+      "occurrences": 165,
+      "baseline_t": 0,
+      "baseline_qc": 2
+    },
+    {
+      "name": "mod1023_cell0108",
+      "file": "mod1023_cell0108.pla",
+      "inputs": 6,
+      "cubes": 2,
+      "occurrences": 165,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0109",
+      "file": "mod1023_cell0109.pla",
+      "inputs": 7,
+      "cubes": 2,
+      "occurrences": 165,
+      "baseline_t": 0,
+      "baseline_qc": 2
+    },
+    {
+      "name": "mod1023_cell0110",
+      "file": "mod1023_cell0110.pla",
+      "inputs": 7,
+      "cubes": 2,
+      "occurrences": 165,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0111",
+      "file": "mod1023_cell0111.pla",
+      "inputs": 7,
+      "cubes": 2,
+      "occurrences": 165,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0112",
+      "file": "mod1023_cell0112.pla",
+      "inputs": 2,
+      "cubes": 1,
+      "occurrences": 165,
+      "baseline_t": 0,
+      "baseline_qc": 1
+    },
+    {
+      "name": "mod1023_cell0113",
+      "file": "mod1023_cell0113.pla",
+      "inputs": 2,
+      "cubes": 3,
+      "occurrences": 165,
+      "baseline_t": 0,
+      "baseline_qc": 3
+    },
+    {
+      "name": "mod1023_cell0114",
+      "file": "mod1023_cell0114.pla",
+      "inputs": 6,
+      "cubes": 2,
+      "occurrences": 164,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0115",
+      "file": "mod1023_cell0115.pla",
+      "inputs": 6,
+      "cubes": 2,
+      "occurrences": 144,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0116",
+      "file": "mod1023_cell0116.pla",
+      "inputs": 6,
+      "cubes": 2,
+      "occurrences": 142,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0117",
+      "file": "mod1023_cell0117.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 115,
+      "baseline_t": 8,
+      "baseline_qc": 11
+    },
+    {
+      "name": "mod1023_cell0118",
+      "file": "mod1023_cell0118.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 115,
+      "baseline_t": 0,
+      "baseline_qc": 3
+    },
+    {
+      "name": "mod1023_cell0119",
+      "file": "mod1023_cell0119.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 115,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0120",
+      "file": "mod1023_cell0120.pla",
+      "inputs": 5,
+      "cubes": 2,
+      "occurrences": 115,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0121",
+      "file": "mod1023_cell0121.pla",
+      "inputs": 6,
+      "cubes": 2,
+      "occurrences": 110,
+      "baseline_t": 0,
+      "baseline_qc": 2
+    },
+    {
+      "name": "mod1023_cell0122",
+      "file": "mod1023_cell0122.pla",
+      "inputs": 4,
+      "cubes": 3,
+      "occurrences": 105,
+      "baseline_t": 0,
+      "baseline_qc": 3
+    },
+    {
+      "name": "mod1023_cell0123",
+      "file": "mod1023_cell0123.pla",
+      "inputs": 4,
+      "cubes": 4,
+      "occurrences": 105,
+      "baseline_t": 8,
+      "baseline_qc": 12
+    },
+    {
+      "name": "mod1023_cell0124",
+      "file": "mod1023_cell0124.pla",
+      "inputs": 4,
+      "cubes": 3,
+      "occurrences": 105,
+      "baseline_t": 8,
+      "baseline_qc": 11
+    },
+    {
+      "name": "mod1023_cell0125",
+      "file": "mod1023_cell0125.pla",
+      "inputs": 6,
+      "cubes": 3,
+      "occurrences": 55,
+      "baseline_t": 8,
+      "baseline_qc": 11
+    },
+    {
+      "name": "mod1023_cell0126",
+      "file": "mod1023_cell0126.pla",
+      "inputs": 6,
+      "cubes": 3,
+      "occurrences": 55,
+      "baseline_t": 8,
+      "baseline_qc": 11
+    },
+    {
+      "name": "mod1023_cell0127",
+      "file": "mod1023_cell0127.pla",
+      "inputs": 4,
+      "cubes": 3,
+      "occurrences": 55,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0128",
+      "file": "mod1023_cell0128.pla",
+      "inputs": 4,
+      "cubes": 2,
+      "occurrences": 55,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0129",
+      "file": "mod1023_cell0129.pla",
+      "inputs": 4,
+      "cubes": 4,
+      "occurrences": 55,
+      "baseline_t": 8,
+      "baseline_qc": 12
+    },
+    {
+      "name": "mod1023_cell0130",
+      "file": "mod1023_cell0130.pla",
+      "inputs": 4,
+      "cubes": 3,
+      "occurrences": 55,
+      "baseline_t": 8,
+      "baseline_qc": 11
+    },
+    {
+      "name": "mod1023_cell0131",
+      "file": "mod1023_cell0131.pla",
+      "inputs": 6,
+      "cubes": 2,
+      "occurrences": 55,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0132",
+      "file": "mod1023_cell0132.pla",
+      "inputs": 6,
+      "cubes": 2,
+      "occurrences": 55,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0133",
+      "file": "mod1023_cell0133.pla",
+      "inputs": 5,
+      "cubes": 2,
+      "occurrences": 50,
+      "baseline_t": 0,
+      "baseline_qc": 2
+    },
+    {
+      "name": "mod1023_cell0134",
+      "file": "mod1023_cell0134.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 50,
+      "baseline_t": 8,
+      "baseline_qc": 11
+    },
+    {
+      "name": "mod1023_cell0135",
+      "file": "mod1023_cell0135.pla",
+      "inputs": 6,
+      "cubes": 3,
+      "occurrences": 50,
+      "baseline_t": 0,
+      "baseline_qc": 3
+    },
+    {
+      "name": "mod1023_cell0136",
+      "file": "mod1023_cell0136.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 50,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0137",
+      "file": "mod1023_cell0137.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 50,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0138",
+      "file": "mod1023_cell0138.pla",
+      "inputs": 6,
+      "cubes": 2,
+      "occurrences": 33,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0139",
+      "file": "mod1023_cell0139.pla",
+      "inputs": 6,
+      "cubes": 2,
+      "occurrences": 33,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0140",
+      "file": "mod1023_cell0140.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 31,
+      "baseline_t": 4,
+      "baseline_qc": 7
+    },
+    {
+      "name": "mod1023_cell0141",
+      "file": "mod1023_cell0141.pla",
+      "inputs": 6,
+      "cubes": 3,
+      "occurrences": 31,
+      "baseline_t": 0,
+      "baseline_qc": 3
+    },
+    {
+      "name": "mod1023_cell0142",
+      "file": "mod1023_cell0142.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 24,
+      "baseline_t": 0,
+      "baseline_qc": 3
+    },
+    {
+      "name": "mod1023_cell0143",
+      "file": "mod1023_cell0143.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 20,
+      "baseline_t": 8,
+      "baseline_qc": 11
+    },
+    {
+      "name": "mod1023_cell0144",
+      "file": "mod1023_cell0144.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 20,
+      "baseline_t": 8,
+      "baseline_qc": 11
+    },
+    {
+      "name": "mod1023_cell0145",
+      "file": "mod1023_cell0145.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 20,
+      "baseline_t": 8,
+      "baseline_qc": 11
+    },
+    {
+      "name": "mod1023_cell0146",
+      "file": "mod1023_cell0146.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 20,
+      "baseline_t": 8,
+      "baseline_qc": 11
+    },
+    {
+      "name": "mod1023_cell0147",
+      "file": "mod1023_cell0147.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 10,
+      "baseline_t": 8,
+      "baseline_qc": 11
+    },
+    {
+      "name": "mod1023_cell0148",
+      "file": "mod1023_cell0148.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 5,
+      "baseline_t": 8,
+      "baseline_qc": 11
+    },
+    {
+      "name": "mod1023_cell0149",
+      "file": "mod1023_cell0149.pla",
+      "inputs": 5,
+      "cubes": 2,
+      "occurrences": 5,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    },
+    {
+      "name": "mod1023_cell0150",
+      "file": "mod1023_cell0150.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 5,
+      "baseline_t": 8,
+      "baseline_qc": 11
+    },
+    {
+      "name": "mod1023_cell0151",
+      "file": "mod1023_cell0151.pla",
+      "inputs": 5,
+      "cubes": 3,
+      "occurrences": 4,
+      "baseline_t": 8,
+      "baseline_qc": 11
+    },
+    {
+      "name": "mod1023_cell0152",
+      "file": "mod1023_cell0152.pla",
+      "inputs": 5,
+      "cubes": 2,
+      "occurrences": 4,
+      "baseline_t": 4,
+      "baseline_qc": 6
+    }
+  ]
+}
