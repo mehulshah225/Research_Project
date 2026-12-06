@@ -19,8 +19,12 @@ import pandas as pd
 
 import run_all as R
 
-SETS = [(10, 1023), (12, 4087)]
-OUT = os.path.join(R.WORKDIR, "results", "mod_cell_n10_n12")
+import sys
+# Usage: python3 run_new_cells.py [n:N ...]   (default: 10:1023 12:4087)
+SETS = ([tuple(int(v) for v in a.split(":")) for a in sys.argv[1:]]
+        or [(10, 1023), (12, 4087)])
+TAG = "_".join(f"n{n}" for n, _ in SETS)
+OUT = os.path.join(R.WORKDIR, "results", f"mod_cell_{TAG}")
 for sub in ("esop", "eosops", "final_parser"):
     os.makedirs(os.path.join(OUT, sub), exist_ok=True)
 
@@ -65,7 +69,6 @@ def unpack():
 
 
 def main():
-    unpack()
     rows, summary = [], []
     for n, N in SETS:
         d = os.path.join(R.WORKDIR, "benchmarks", "mod_cells_pla",
@@ -95,7 +98,7 @@ def main():
             "QC reduction %": round(100 * (bq - fq) / bq, 2),
         })
 
-    path = os.path.join(R.WORKDIR, "results_modcells_n10_n12.xlsx")
+    path = os.path.join(R.WORKDIR, f"results_modcells_{TAG}.xlsx")
     with pd.ExcelWriter(path) as xw:
         pd.DataFrame(rows).to_excel(xw, sheet_name="Cells", index=False)
         pd.DataFrame(summary).to_excel(xw, sheet_name="Summary", index=False)
